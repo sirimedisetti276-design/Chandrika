@@ -1,0 +1,37 @@
+# Python Data Types
+
+# 1. Integer
+a = 10
+print("Integer:", a, type(a))
+
+# 2. Float
+b = 10.5
+print("Float:", b, type(b))
+
+# 3. Complex
+c = 3 + 5j
+print("Complex:", c, type(c))
+
+# 4. String
+d = "Python"
+print("String:", d, type(d))
+
+# 5. Boolean
+e = True
+print("Boolean:", e, type(e))
+
+# 6. List
+f = [10, 20, 30, 40]
+print("List:", f, type(f))
+
+# 7. Tuple
+g = (10, 20, 30, 40)
+print("Tuple:", g, type(g))
+
+# 8. Set
+h = {10, 20, 30, 10}
+print("Set:", h, type(h))
+
+# 9. Dictionary
+i = {"name": "Ravi", "age": 18}
+print("Dictionary:", i, type(i))
